@@ -45,7 +45,7 @@ It then returns the updated JWT and expiration date via the `X-GN-Access-Token` 
 
 Here is a diagram (taken from the Auth0 website) showing the JWT authentication flow.
 
-(todo: upload JWT diagram)
+![JWT Diagram](https://user-images.githubusercontent.com/11639738/29339435-312f95da-8255-11e7-9486-aead6ca9fbd7.png)
 
 ### JWT Format for User Authentication
 
