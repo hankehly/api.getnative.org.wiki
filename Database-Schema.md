@@ -1,6 +1,6 @@
 # Illustration
 
-(todo: upload)
+![Database Schema](https://user-images.githubusercontent.com/11639738/29339387-f824def8-8254-11e7-9416-f49afdab6c80.png)
 
 # Creation of Resources
 
