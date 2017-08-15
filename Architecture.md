@@ -1,4 +1,4 @@
-(todo: Upload architecture image)
+![Architecture](https://user-images.githubusercontent.com/11639738/29339448-3d0614ec-8255-11e7-9458-4f6dec51256e.png)
 
 ### Physical Machines
 The production web server is hosted on a separate physical machine from the database server for security reasons.
